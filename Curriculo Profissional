@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pr-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Profissional</title>
+</head>
+<body>
+    <h1>Anna Clara Rodrigues Rebecca</h1>
+    <p>
+        <strong> Email: </strong>
+         anna.rebecca@edu.senai.br  
+        <strong> | Telefone:</strong>
+         (14)998956203
+    </p>
+    <p>
+        <strong>Endereço: </strong>
+        Rua Mineiros, 312, Brotas-SP 
+        <strong> | CEP: 17380158</strong>
+    </p>
+   <hr>
+   <h2>Objetivo</h2>
+    <p>
+        Busco minha primeira experiência profissional, com foco no desenvolvimento das minhas habilidades, aprendizado contínuo e crescimento pessoal e profissional, contribuindo de forma responsável, dedicada e proativa para a empresa.
+    </p>
+
+    <hr>
+    <h2>Experiência Profissional </h2>
+    <h3> Educação</h3>
+    <p>
+        <strong>1. Escola SESI</strong> 
+         Cursando (previsão de conclusão: 2027)"
+    </p>
+    <p>
+        <strong>2. Escola SENAI</strong>
+        Cursando (previsão de conclusão: 2027)"
+    </p>
+
+    <hr>
+    <h2>Habilidades</h2>
+        <p>
+            <strong> Programação: </strong>
+            HTML, CSS, C++.
+        </p>
+        <p>
+            <strong> Ferramentas:</strong>
+            GitHub, Visual Studio Code.
+        </p>
+        <p>
+            <strong> Idiomas:</strong>
+            Português (nativo), inglês (avançado).
+        </p>
+    <hr> 
+        <h2> Certificações</h2>
+        <p>
+            <strong>Certificações disponíveis em:</strong>
+            <a href="https://www.linkedin.com/in/anna-clara-22aba9401/">Linkedin</a>
+        </p>
+    <hr>
+        <h2> Projetos:</h2>
+        <p>
+        <h3>Projetos de Robótica:</h3>
+        </p>
+        <p>
+            <i>1. First Lego League (2021-2024)</i>
+        </p>
+        <p>
+           Desenvolvimento de projetos inovadores envolvendo robótica e solução de problemas reais, com foco em pesquisa, trabalho em equipe e programação de robôs LEGO.
+        </p>
+        <p>
+            <i>2. Olimpíada Brasileira de Robótica (2025-2026)</i>
+        </p>
+        <p>
+            Participação no desenvolvimento de soluções robóticas para desafios práticos, incluindo programação, integração de sensores e atuação em equipe em competições.
+        </p>
+        <hr>
+</html>
